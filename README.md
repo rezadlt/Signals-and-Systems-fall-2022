@@ -1,1 +1,1 @@
-In this coursework for Signal and Systems course in Sharif University of Technology, we receive a merge of signals from two audio files to shift the frequency of one of the initial audio files implying Discrete Fourier Transform(DFT) to find the equation for IDF(Inverse DFT) by (using Python) language.
+Final project for the Signals and Systems course at Sharif University of Technology, written in Python. We shift the frequency of one of two audio files using the discrete Fourier transform (DFT), mix it with the other file, and recover it with the inverse DFT.
